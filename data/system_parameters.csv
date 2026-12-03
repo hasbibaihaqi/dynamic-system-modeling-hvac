@@ -1,0 +1,12 @@
+parameter,simbol,nilai,satuan,deskripsi
+kapasitas_termal_ruang,Cr,500000.0,J/K,Kapasitas termal efektif udara dan furnitur ruangan
+kapasitas_termal_dinding,Cw,10000000.0,J/K,Kapasitas termal massa dinding bata plester
+resistansi_ruang_dinding,R_rw,0.002,K/W,Resistansi termal konduksi-konveksi antara dinding dan udara ruang
+resistansi_luar_dinding,R_ow,0.004,K/W,Resistansi termal konduksi-konveksi antara lingkungan luar dan dinding
+beban_panas_internal,Q_int,2500.0,W,Laju pembangkitan kalor penghuni dan peralatan elektronik
+kapasitas_hvac_maks,Q_hvac_max,6500.0,W,Kapasitas pendinginan maksimum unit HVAC
+setpoint_suhu,T_set,24.0,degC,Target suhu kenyamanan termal ruangan
+gain_proporsional,Kp,50.0,%/degC,Penguatan kontroler proporsional HVAC
+suhu_lingkungan_nominal,T_amb_nom,32.0,degC,Suhu udara lingkungan luar nominal
+suhu_awal_ruang,Tr0,30.0,degC,Kondisi awal suhu udara ruangan pada t=0 s
+suhu_awal_dinding,Tw0,31.0,degC,Kondisi awal suhu massa dinding pada t=0 s

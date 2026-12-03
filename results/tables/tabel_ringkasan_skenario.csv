@@ -1,0 +1,4 @@
+Skenario,Tr_Awal_C,Tr_Akhir_24j_C,Tr_Maks_C,Tr_Min_C,Tw_Akhir_24j_C,u_Rata2_%,Energi_Serap_kWh
+Skenario 1: HVAC Mati (Open-Loop),30.0,45.52,45.52,30.0,40.55,0.0,0.0
+Skenario 2: HVAC Aktif (Tamb Konstan 32°C),30.0,25.12,30.0,25.12,27.42,60.52,94.39
+Skenario 3: HVAC Aktif (Tamb Sinusoidal 26-34°C),30.0,24.93,30.0,24.89,25.97,57.3,89.37
